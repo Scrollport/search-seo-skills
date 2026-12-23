@@ -21,7 +21,7 @@ No target word counts: a section is long enough when it proves its point.
 
 ## Questions to answer
 
-- {question} ({Google or ChatGPT})
+- {question} ({Reddit, Quora, search phrase or ChatGPT})
 
 ## Only you can add
 
@@ -113,4 +113,5 @@ Total ${spent} of ${approved} approved. Reused from a Next SEO Moves plan: {item
 ### Limits
 
 - One market; Google results and the ChatGPT answer seen on one day, and answers vary between runs.
+- Google's own related questions were not read; the questions come from the places named above.
 - {Pages not read, sources not found, and facts waiting for you.}

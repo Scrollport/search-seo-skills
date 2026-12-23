@@ -1,5 +1,19 @@
 # Changelog
 
+## 5.2.0 — 2026-12-23
+
+Moves off tools that are leaving Scrollport, with a fresh live run.
+
+- The check for a page you already have uses ScrapeCreators' Google Search
+  ($0.0027) instead of Serper.
+- Pages are read with Firecrawl Scrape ($0.0025) instead of Bright Data. A
+  second read of the whole page replaces the backup reader.
+- Results pages now come back with each site's real address, which takes from
+  one to four minutes, so the agent starts all six together and then reads
+  each one. A result whose address Google hid is named by its title only.
+- At prices inspected on 23 December 2026 a run costs at most $0.2722, or
+  $0.2514 when you name the rivals.
+
 ## 5.1.3 — 2026-11-09
 
 Wording only: the Skill now says what leaves the conversation. Up to 20

@@ -56,6 +56,9 @@ Discover by intent and inspect every tool each week: confirm it is live and
 read its input fields and price. Send the same inputs every week so captures
 compare.
 
+Before the next rehearsal, choose live replacements for `brightdata.web-scrape`
+and `serper.google-search` below: both left Scrollport in December 2026.
+
 | Job | Tool | Input |
 | --- | --- | --- |
 | Pricing, home and changelog pages | `firecrawl.web-scrape` | url, formats ["markdown"], onlyMainContent true |

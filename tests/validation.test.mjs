@@ -239,7 +239,10 @@ test("fixes from the paid verification runs stay in place", () => {
   assert(moves.includes("with its data date"), "sample positions that today's results page does not confirm carry their data date");
   assert(moves.includes("at least two CREATE candidates"), "the shortlist keeps two new-page candidates");
   assert(!movesResult.slice(movesResult.indexOf("## Details")).includes("### Sources"), "Details does not repeat the moves table as a sources list");
-  assert(brief.includes("research about 3 minutes") && brief.includes("6–8 minutes"), "Article Brief + Draft states an honest time");
+  // Today's results page alone can take one to four minutes (23 Dec 2026).
+  assert(brief.includes("the time (about 10 minutes)") && !brief.includes("6–8 minutes"), "Article Brief + Draft states an honest time");
+  assert(moves.includes("start all six without waiting") && brief.includes("keep reading the same run"), "slow results pages are read back, never bought twice");
+  assert([moves, brief].every((text) => text.includes("never guess the site")), "a result with a hidden address is never given a guessed site");
   assert(!brief.includes("search_volume,desc") && brief.includes("key terms"), "keyword ideas are not sorted by volume and keep the seed's key terms");
   assert(brief.includes("Check for a page you already have"), "the brief checks for an existing page before briefing");
   assert(brief.includes("Re-pick only once"), "the target can be re-picked once after reading the results page");

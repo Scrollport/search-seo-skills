@@ -3,7 +3,7 @@
   "schema_version": 2,
   "id": "seo-content-brief",
   "title": "Article Brief + Draft",
-  "version": "4.1.3",
+  "version": "4.2.0",
   "status": "verified",
   "customer_proven": false,
   "summary": "It finds the phrases people really search, reads today's Google results, one ChatGPT answer and 10 sources, then gives you a cited brief and a first draft to edit.",
@@ -14,8 +14,7 @@
     { "id": "seo-keyword-discovery", "tool_ids": ["dataforseo.keyword-ideas"] },
     { "id": "seo-keyword-analysis", "tool_ids": ["dataforseo.keyword-overview"] },
     { "id": "keyword-demand-research", "tool_ids": ["dataforseo.google-ads-search-volume"] },
-    { "id": "web-search", "tool_ids": ["dataforseo.google-serp-organic", "serper.google-search", "exa.search"] },
-    { "id": "website-content-extraction", "tool_ids": ["brightdata.web-scrape"] },
+    { "id": "web-search", "tool_ids": ["dataforseo.google-serp-organic", "scrapecreators.v1-google-search", "exa.search"] },
     { "id": "web-page-extraction", "tool_ids": ["firecrawl.web-scrape"] },
     { "id": "ai-search-visibility", "tool_ids": ["dataforseo.chatgpt-search"] }
   ],
@@ -46,19 +45,14 @@
         "purpose": "Read today's top 10 results for the target and whether an AI Overview shows; once more if the target is re-picked because Google reads it differently."
       },
       {
-        "tool_id": "serper.google-search",
+        "tool_id": "scrapecreators.v1-google-search",
         "required": true,
-        "purpose": "Collect Google's related questions and related searches for the target, and check with a site: search whether the site already has a page on it; backup results page when a location code is unknown."
-      },
-      {
-        "tool_id": "brightdata.web-scrape",
-        "required": true,
-        "purpose": "Read the top three ranking pages."
+        "purpose": "Find the questions people ask about the target on Reddit and Quora, and check with a site: search whether the site already has a page on it; backup results page when a location code is unknown."
       },
       {
         "tool_id": "firecrawl.web-scrape",
-        "required": false,
-        "purpose": "Re-read a page whose main content came back empty; only when needed and within budget."
+        "required": true,
+        "purpose": "Read the top three ranking pages; read a page a second time only when its main content is missing."
       },
       {
         "tool_id": "dataforseo.chatgpt-search",
@@ -89,9 +83,9 @@
   ],
   "cost": {
     "currency": "USD",
-    "model": "Pay per call: keyword ideas and an overview, a live results page (a second only if the target is re-picked), related questions, a check for an existing page, three page reads, one ChatGPT answer and two source searches. Drafting costs nothing extra.",
+    "model": "Pay per call: keyword ideas and an overview, a live results page (a second only if the target is re-picked), a search for the questions people ask, a check for an existing page, three page reads, one ChatGPT answer and two source searches. Drafting costs nothing extra.",
     "trial_safe_max_usd": "0.150000",
-    "notes": "Inspected 14 October 2026: keyword ideas and the overview cost $0.016800 per call plus $0.000200 per idea or phrase; live results page $0.014000; source search $0.009800; ChatGPT answer $0.005600; page read $0.003300; related questions, site search and backup read $0.002500 each. Default maximum $0.120700, including one possible re-pick; less when a Next SEO Moves plan supplies the keyword, results page and site check. A $0.126000 Google Ads demand check runs only if no phrase has volume and you say yes. Re-inspected on every run."
+    "notes": "Inspected 23 December 2026: keyword ideas and the overview cost $0.016800 per call plus $0.000200 per idea or phrase; live results page $0.014000; source search $0.009800; ChatGPT answer $0.005600; questions search and site search $0.002700 each; page read $0.002500. Default maximum $0.118700, including one possible re-pick; less when a Next SEO Moves plan supplies the keyword, results page and site check. A $0.126000 Google Ads demand check runs only if no phrase has volume and you say yes. Re-inspected on every run."
   },
   "approvals": [
     "Shows the maximum cost before the first paid call and waits for your yes",
@@ -105,8 +99,8 @@
     "A local folder or conversation state for progress, sources, the brief and the draft"
   ],
   "evidence": {
-    "verified_at": "2026-10-14",
-    "review_due_at": "2026-11-13",
-    "summary_path": "evidence/2026-10-14-verification.md"
+    "verified_at": "2026-12-23",
+    "review_due_at": "2027-01-22",
+    "summary_path": "evidence/2026-12-23-verification.md"
   }
 }

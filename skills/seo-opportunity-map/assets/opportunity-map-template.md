@@ -49,7 +49,7 @@ Monthly searches rank these options; they are not a traffic forecast. A missing 
 - Market and date: {country}, {language}, {date}
 - Samples (100 rows each, by search volume, data from {month}): {site} ({n} phrases ranked in total; {n} rows dropped as users' pages or other brands' searches), {rival 1}, {rival 2}
 - Search Console: {queries and pages, {date range}, or not supplied}; AI features report: {used or not supplied}
-- Overview: {n} phrases; site searches: {n}; results pages: {n}; page reads: {n} (backup reads: {n})
+- Overview: {n} phrases; site searches: {n}; results pages: {n}; page reads: {n} (second reads: {n})
 
 ### Costs and runs
 

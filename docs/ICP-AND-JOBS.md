@@ -59,8 +59,8 @@ wrappers around individual API endpoints. A new function Skill must have:
 - **Proof:** a finished Next SEO Moves result, exact observed provider spend,
   explicit uncertainty and no-ranking-guarantee boundary.
 - **Low-friction trial:** one site, one market, two auto-found rivals and five
-  moves inside a $0.275800 maximum at 14 October 2026 prices; one brief and
-  draft inside $0.120700, plus an optional $0.126000 demand check; the AI visibility check has a bounded 59-answer plan at about $0.30, with a normal approval ceiling of $0.50 at inspected prices.
+  moves inside a $0.272200 maximum at 23 December 2026 prices; one brief and
+  draft inside $0.118700, plus an optional $0.126000 demand check; the AI visibility check has a bounded 59-answer plan at about $0.30, with a normal approval ceiling of $0.50 at inspected prices.
 - **Qualification:** demonstrated unresolved customer pain precedes the offer; an internal example is not customer validation.
 
 The campaign may begin only after the public repository, Skill page and proof
