@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.1.0 — 2026-12-23
+
+Moves off tools that are leaving Scrollport, with a fresh complete run.
+
+- Pages are read with Firecrawl Scrape ($0.0025) instead of Bright Data, and
+  the optional search for the business's own page uses ScrapeCreators' Google
+  Search instead of Serper.
+- The questions, engines, rounds, counts and report are unchanged. A complete
+  run still costs at most about $0.30.
+
 ## 4.0.2 — 2026-11-09
 
 Wording only. Adds a link to the Skill's page on scrollport.com (an example result, prices and setup), so readers on ClawHub and other mirrors can find it. The workflow, tools, prices and verification are unchanged.

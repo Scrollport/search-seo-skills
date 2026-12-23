@@ -3,7 +3,7 @@
   "schema_version": 2,
   "id": "seo-opportunity-map",
   "title": "Next SEO Moves",
-  "version": "5.1.3",
+  "version": "5.2.0",
   "status": "verified",
   "customer_proven": false,
   "summary": "It checks what your site and two rivals rank for, today's Google results and the pages involved, then lists the five SEO changes most worth your time.",
@@ -33,13 +33,7 @@
       "id": "web-search",
       "tool_ids": [
         "dataforseo.google-serp-organic",
-        "serper.google-search"
-      ]
-    },
-    {
-      "id": "website-content-extraction",
-      "tool_ids": [
-        "brightdata.web-scrape"
+        "scrapecreators.v1-google-search"
       ]
     },
     {
@@ -85,19 +79,14 @@
         "purpose": "Read today's results page for each candidate move: who ranks, what kind of page wins and whether an AI Overview shows."
       },
       {
-        "tool_id": "serper.google-search",
+        "tool_id": "scrapecreators.v1-google-search",
         "required": true,
         "purpose": "Check with a site: search that no existing page already covers a proposed new page; backup results page when a location code is unknown."
       },
       {
-        "tool_id": "brightdata.web-scrape",
-        "required": true,
-        "purpose": "Read the home page, the site's pages behind updates and the rival pages behind new pages."
-      },
-      {
         "tool_id": "firecrawl.web-scrape",
-        "required": false,
-        "purpose": "Re-read a page whose main content came back empty; only when needed and within budget."
+        "required": true,
+        "purpose": "Read the home page, the site's pages behind updates and the rival pages behind new pages; read a page a second time only when its main content is missing."
       }
     ],
     "connected_apps": []
@@ -120,7 +109,7 @@
     "currency": "USD",
     "model": "Pay per call: three 100-row ranking samples, a 20-phrase overview, one live results page per move and a few page reads.",
     "trial_safe_max_usd": "0.300000",
-    "notes": "Inspected 14 October 2026: ranking samples, rival finding and the overview cost $0.016800 per call plus $0.000200 per row or phrase; live results page $0.014000; site search $0.002500; page read $0.003300; backup read $0.002500. Default maximum $0.275800 ($0.255000 with named rivals); most runs spend less. Shown and approved before the first paid call, and re-inspected on every run."
+    "notes": "Inspected 23 December 2026: ranking samples, rival finding and the overview cost $0.016800 per call plus $0.000200 per row or phrase; live results page $0.014000; site search $0.002700; page read $0.002500. Default maximum $0.272200 ($0.251400 with named rivals); most runs spend less. Shown and approved before the first paid call, and re-inspected on every run."
   },
   "approvals": [
     "Shows the maximum cost before the first paid call and waits for your yes",
@@ -133,8 +122,8 @@
     "A local folder or conversation state for progress, the result and plan files"
   ],
   "evidence": {
-    "verified_at": "2026-10-14",
-    "review_due_at": "2026-11-13",
-    "summary_path": "evidence/2026-10-14-verification.md"
+    "verified_at": "2026-12-23",
+    "review_due_at": "2027-01-22",
+    "summary_path": "evidence/2026-12-23-verification.md"
   }
 }

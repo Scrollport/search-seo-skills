@@ -1,5 +1,21 @@
 # Changelog
 
+## 4.2.0 — 2026-12-23
+
+Moves off tools that are leaving Scrollport, with a fresh live run from a Next
+SEO Moves plan.
+
+- Readers' questions come from Reddit and Quora threads, the phrases people
+  search and ChatGPT's follow-ups. No live tool returns Google's own related
+  questions, which came from Serper.
+- The check for a page you already have uses ScrapeCreators' Google Search
+  ($0.0027), and pages are read with Firecrawl Scrape ($0.0025) instead of
+  Bright Data.
+- The stated time is about 10 minutes, because today's results page can take
+  from one to four of them.
+- At prices inspected on 23 December 2026 a brief and draft cost at most
+  $0.1187.
+
 ## 4.1.3 — 2026-11-09
 
 Wording only. Adds a link to the Skill's page on scrollport.com (an example result, prices and setup), so readers on ClawHub and other mirrors can find it. The workflow, tools, prices and verification are unchanged.

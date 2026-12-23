@@ -3,7 +3,7 @@
   "schema_version": 2,
   "id": "ai-visibility-review",
   "title": "AI Visibility and Citation Plan",
-  "version": "4.0.2",
+  "version": "4.1.0",
   "status": "verified",
   "customer_proven": false,
   "summary": "Check how ChatGPT, Gemini and Google AI Mode answer buyer questions, investigate the pages cited in those answers, and turn the evidence into a prioritized action plan and repeatable recheck.",
@@ -22,13 +22,7 @@
     {
       "id": "web-search",
       "tool_ids": [
-        "serper.google-search"
-      ]
-    },
-    {
-      "id": "website-content-extraction",
-      "tool_ids": [
-        "brightdata.web-scrape"
+        "scrapecreators.v1-google-search"
       ]
     },
     {
@@ -56,19 +50,14 @@
         "purpose": "Ask ChatGPT each exact question, logged-out, without forcing web search for the counted answers and with forced search for the separate source pass."
       },
       {
-        "tool_id": "serper.google-search",
+        "tool_id": "scrapecreators.v1-google-search",
         "required": false,
         "purpose": "Find the business's own page that should answer a buyer question when it isn't linked from the home page."
       },
       {
-        "tool_id": "brightdata.web-scrape",
-        "required": true,
-        "purpose": "Open the business's pages and the pages cited by each engine before building a fix on them."
-      },
-      {
         "tool_id": "firecrawl.web-scrape",
-        "required": false,
-        "purpose": "Re-read a page once when the first read comes back empty or as navigation only."
+        "required": true,
+        "purpose": "Open the business's pages and the pages cited by each engine before building a fix on them; read a page a second time only when the first read comes back empty or as navigation only."
       },
       {
         "tool_id": "cloro.gemini-search",
@@ -96,7 +85,7 @@
   ],
   "cost": {
     "currency": "USD",
-    "model": "45 buyer answers, nine by-name answers, five ChatGPT source-pass answers; up to 12 page reads, four fallback reads and two searches. Optional enrichment is separately quoted.",
+    "model": "45 buyer answers, nine by-name answers, five ChatGPT source-pass answers; up to 12 page reads, four second reads and two searches. Optional enrichment is separately quoted.",
     "trial_safe_max_usd": "0.500000",
     "notes": "Inspect actual current prices before approving. Expected core cost about $0.30, excluding the host agent model; reserve at most $0.50 for the bounded plan. Missing tools or an unaffordable plan stop before paid work. A plan with fewer engines is explicitly labelled, never silently substituted."
   },
@@ -112,9 +101,9 @@
     "A Markdown report is available when the host cannot run local scripts"
   ],
   "evidence": {
-    "verified_at": "2026-10-20",
-    "review_due_at": "2026-11-19",
-    "summary_path": "evidence/2026-10-20-rehearsal.md"
+    "verified_at": "2026-12-23",
+    "review_due_at": "2027-01-22",
+    "summary_path": "evidence/2026-12-23-verification.md"
   },
   "changelog_path": "CHANGELOG.md"
 }
